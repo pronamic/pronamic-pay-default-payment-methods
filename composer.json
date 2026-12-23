@@ -17,9 +17,9 @@
 		}
 	},
 	"require": {
-		"php": ">=8.0",
+		"php": ">=8.3",
 		"pronamic/wp-pay-logos": "^2.0",
-		"wp-pay/core": "^4.0"
+		"wp-pay/core": "^4.37"
 	},
 	"require-dev": {
 		"pronamic/wp-coding-standards": "^2.5",
